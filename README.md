@@ -123,3 +123,4 @@ Yes, on a hypervisor that exposes a dedicated physical NIC to the VM for EtherCA
 TwinCAT, EtherCAT, and TwinSAFE are trademarks of Beckhoff Automation GmbH. This page is an independent guide and is not affiliated with or endorsed by Beckhoff. Feature availability depends on the installed TwinCAT build and the licensed level.
 
 <!-- m:e206af4247 -->
+
